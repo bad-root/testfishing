@@ -1,0 +1,8 @@
+{
+  "name": "test-educatif-phishing",
+  "version": "1.0.0",
+  "description": "Test educatif pour comprendre les techniques phishing",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
